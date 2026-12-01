@@ -11,6 +11,7 @@ public class LinkedList {
         size = 0;
     }
 
+    // singly linked lists, but keeps track of tail.
     // add electron at the end of the list (newest hit)
     public void add_at_tail(Electron data) {
         Node n = new Node(data);
@@ -81,7 +82,7 @@ public class LinkedList {
         }
     }
 
-    // print the first few electrons (printing thousands would flood the screen)
+    // prints the first few electrons, sanity check
     public void print(int how_many) {
         Node curr = head;
         int i = 1;

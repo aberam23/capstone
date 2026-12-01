@@ -13,12 +13,14 @@ public class Electron {
     private final double x;      // position along the slit direction (m)
     private final double y;      // position across the slits, where fringes show up (m)
 
+    // constructor
     Electron(){
         number = 0;
         x = 0;
         y = 0;
     }
 
+    //electron object includes number of electron and x,y coordinates of where it hits on the screen.
     Electron(int number, double x, double y){
         this.number = number;
         this.x = x;
@@ -32,10 +34,12 @@ public class Electron {
         return h / momentum;
     }
 
+    // print method
     public void print_electron(){
         System.out.printf("#%d: y = %+.4f mm", number, y * 1000);
     }
 
+    //getters
     public double get_x(){
         return x;
     }

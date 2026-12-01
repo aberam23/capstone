@@ -23,6 +23,7 @@ public class SlitPattern {
             envelope = sinc * sinc;
         }
 
+        //stop here if only one slit
         if (num_slits == 1) {
             return envelope;
         }

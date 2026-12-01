@@ -1,9 +1,16 @@
 import java.util.Random;
 import java.util.Scanner;
 
-// electron double-slit experiment
-// each electron lands at ONE random spot chosen from |psi|^2.
-// with enough electrons, the interference fringes show up.
+// CSC 112: Capstone Project
+// Mandy Abercrombie
+//
+// Project details:
+// Computational electron double-slit experiment.
+// Each electron lands at ONE random spot chosen from |psi|^2.
+// With enough electrons through two slits, the interference fringes show up.
+// Also allows user to conduct one-slit experiment to compare with two-slit results.
+// Saves resulting .png of screen to directory.
+
 public class Main {
 
     public static double slitWidth = 100e-9;
