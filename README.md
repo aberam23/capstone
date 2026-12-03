@@ -4,7 +4,7 @@ The electron double-slit experiment was fundamental for the foundation of Quantu
 
 When Main is run, user is asked to choose either one or two slits, and how many electrons in the experiment. Then, sanity check is run to verify electrons are connected properly in linked list, and a .png of screen is saved to the project directory.
 
-Technologies Used:
+(New) Technologies Used:
 
 - Java.awt, Java.io, Java.imageio (creating, coloring and saving screen .png)
 - Each electron and their coordinates are stored as nodes in a singly linked list.
